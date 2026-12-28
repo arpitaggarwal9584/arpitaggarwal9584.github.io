@@ -174,3 +174,12 @@ tbody th{color:#a9c4d3}
 }
 /*/w*/
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}header p,.godown,.godown i::after,.godown svg{animation:none}}
+
+.line,#about .line,#achievements .line{max-width:none;color:var(--ink);font-weight:500;font-size:clamp(23px,2.5vw,36px);line-height:1.25;letter-spacing:-.015em;text-wrap:balance}
+.line i{font-style:normal;color:#7fd0f5}
+#about>.line{margin-bottom:36px}
+#contact .line{margin:18px 0 10px}
+#projects h2+.line+article{margin-top:34px}
+header .motto{color:#fff;font-size:clamp(23px,2.15vw,35px)}
+header .motto+p{margin-top:12px}
+li span{display:block;margin-top:6px}
