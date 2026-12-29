@@ -183,3 +183,7 @@ tbody th{color:#a9c4d3}
 header .motto{color:#fff;font-size:clamp(23px,2.15vw,35px)}
 header .motto+p{margin-top:12px}
 li span{display:block;margin-top:6px}
+/* logos keep their own colours, so each sits on a white tile */
+.org{display:grid;grid-template-columns:62px 1fr;column-gap:16px;align-items:start}
+.org img{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:10px;padding:5px;margin-top:3px}
+.org span{grid-column:1/-1;margin-top:10px}
