@@ -187,3 +187,5 @@ li span{display:block;margin-top:6px}
 .org{display:grid;grid-template-columns:62px 1fr;column-gap:16px;align-items:start}
 .org img{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:10px;padding:5px;margin-top:3px}
 .org span{grid-column:1/-1;margin-top:10px}
+.kit svg{width:62px;height:62px;padding:10px;margin-top:3px;background:rgba(13,58,90,.55);border:1px solid #2a7dad;border-radius:10px;fill:none;stroke:#8fd6f5;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.kit .b{stroke:#fff}
